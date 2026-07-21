@@ -2,7 +2,7 @@
 
 A local privacy-first reader for your own JSONL conversation exports.
 
-![プロジェクトのビジュアル](docs/assets/hero-system-v1.png)
+![dialogue-reader project visual](assets/dialogue-reader-hero.png)
 
 ## できること
 
