@@ -1,0 +1,5 @@
+data/
+*对话*.html
+*inbox*.jsonl
+*.jsonl
+node_modules/
